@@ -1,5 +1,9 @@
 # gradient-shimmer
 
+[![npm version](https://img.shields.io/npm/v/gradient-shimmer)](https://www.npmjs.com/package/gradient-shimmer)
+[![npm downloads](https://img.shields.io/npm/dm/gradient-shimmer)](https://www.npmjs.com/package/gradient-shimmer)
+[![license](https://img.shields.io/github/license/BIAsia/gradient-shimmer?color=blue)](LICENSE)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/BIAsia/gradient-shimmer/main/assets/hero.png" alt="gradient-shimmer — a multi-stop gradient text shimmer for React" width="760" />
 </p>
